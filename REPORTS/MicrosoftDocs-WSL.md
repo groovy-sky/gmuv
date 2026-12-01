@@ -16,7 +16,7 @@
 | ./use-custom-distro.md | 503 |
 | ./build-custom-distro.md | 503 |
 | /windows/nodejs/setup-on-wsl2 | 503 |
-| /windows/python/web-frameworks | 503 |
+| /windows/python/web-frameworks | 404 |
 | ./tutorials/wsl-database.md | 503 |
 | ./tutorials/wsl-database.md | 503 |
 | ./tutorials/wsl-database.md | 503 |
@@ -24,7 +24,6 @@
 | ./tutorials/gpu-compute.md | 503 |
 | opensource.md | 503 |
 | install.md | 503 |
-| ./compare-versions.md | 503 |
 | /windows/wsl/basic-commands#set-default-wsl-version | 503 |
 | /linux | 503 |
 
@@ -34,57 +33,37 @@
 | --- | --- |
 | https://apps.microsoft.com/detail/9P9TQF7MRM4R | 301 |
 | ./install.md | 503 |
-| ./compare-versions.md | 503 |
-| ./compare-versions.md | 503 |
-| ./compare-versions.md | 503 |
-| ./wsl-config.md#user-settings | 503 |
 | ./disk-space.md | 503 |
 | ./manage.md | 503 |
-| ./networking.md#identify-ip-address | 503 |
-| ./wsl2-mount-disk.md | 503 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/build-custom-distro.md
 
 | URL | State |
 | --- | --- |
-| ./wsl-config.md | 503 |
-| /windows/terminal/json-fragment-extensions#structure-of-the-json-files | 503 |
+| /windows/terminal/json-fragment-extensions#structure-of-the-json-files | 404 |
 | #systemd-recommendations | 503 |
-| ./wsl-config.md | 503 |
-| #configuration-file-recommendations | 503 |
+| #configuration-file-recommendations | 301 |
 | ./use-custom-distro.md | 503 |
-| #test-the-distribution-locally | 503 |
-| https://github.com/microsoft/WSL/blob/master/distributions/DistributionInfo.json | 503 |
-| https://github.com/microsoft/WSL/blob/master/distributions/DistributionInfo.json | 503 |
+| #test-the-distribution-locally | 301 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/case-sensitivity.md
 
 | URL | State |
 | --- | --- |
-| #error-access-denied | 503 |
-| ./wsl2-mount-disk.md | 503 |
+| #error-access-denied | 301 |
 | https://manpages.ubuntu.com/manpages/noble/en/man5/fstab.5.html | 301 |
-| ./wsl-config.md | 503 |
-| ./media/ntfs-properties.png | 503 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/compare-versions.md
 
 | URL | State |
 | --- | --- |
-| #exceptions-for-using-wsl-1-rather-than-wsl-2 | 503 |
+| #exceptions-for-using-wsl-1-rather-than-wsl-2 | 301 |
 | ./install.md#upgrade-version-from-wsl-1-to-wsl-2 | 503 |
-| ms-settings:windowsupdate | 503 |
+| ms-settings:windowsupdate | 404 |
 | https://blogs.vmware.com/workstation/2020/05/vmware-workstation-now-supports-hyper-v-mode.html | 301 |
-| ./faq.yml#will-i-be-able-to-run-wsl-2-and-other-3rd-party-virtualization-tools-such-as-vmware--or-virtualbox- | 503 |
 | ./install-manual.md#step-2---check-requirements-for-running-wsl-2 | 503 |
 | ./basic-commands.md#set-wsl-version-to-1-or-2 | 503 |
-| ./faq.yml | 503 |
 | ./kernel-release-notes.md | 503 |
-| tutorials/wsl-containers.md | 503 |
-| ./connect-usb.md | 503 |
-| ./faq.yml#can-i-access-the-gpu-in-wsl-2--are-there-plans-to-increase-hardware-support- | 503 |
-| ./faq.yml#will-i-be-able-to-run-wsl-2-and-other-3rd-party-virtualization-tools-such-as-vmware--or-virtualbox- | 503 |
-| tutorials/wsl-vscode.md | 503 |
 | https://devblogs.microsoft.com/commandline/the-windows-subsystem-for-linux-in-the-microsoft-store-is-now-generally-available-on-windows-10-and-11 | 301 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/connect-usb.md
@@ -93,7 +72,7 @@
 | --- | --- |
 | ./install.md | 503 |
 | ./basic-commands.md#set-wsl-version-to-1-or-2 | 503 |
-| ms-settings:windowsupdate | 503 |
+| ms-settings:windowsupdate | 404 |
 | /windows/package-manager/winget/ | 503 |
 | https://github.com/dorssel/usbipd-win/releases/latest | 302 |
 | https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl | 301 |
@@ -102,14 +81,14 @@
 
 | URL | State |
 | --- | --- |
-| #how-to-check-your-available-disk-space | 503 |
-| #how-to-expand-the-size-of-your-wsl-2-virtual-hard-disk | 503 |
-| #how-to-repair-a-vhd-mounting-error | 503 |
-| #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 503 |
-| #how-to-expand-the-size-of-your-wsl-2-virtual-hard-disk | 503 |
-| #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 503 |
+| #how-to-check-your-available-disk-space | 301 |
+| #how-to-expand-the-size-of-your-wsl-2-virtual-hard-disk | 301 |
+| #how-to-repair-a-vhd-mounting-error | 301 |
+| #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 301 |
+| #how-to-expand-the-size-of-your-wsl-2-virtual-hard-disk | 301 |
+| #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 301 |
 | /windows-server/administration/windows-commands/diskpart | 503 |
-| #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 503 |
+| #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 301 |
 | ./basic-commands.md#install | 503 |
 | ./basic-commands.md#unregister-or-uninstall-a-linux-distribution | 503 |
 
@@ -117,15 +96,12 @@
 
 | URL | State |
 | --- | --- |
-| /mem/intune/ | 503 |
-| /microsoft-365/security/defender/ | 503 |
+| /mem/intune/ | 404 |
+| /microsoft-365/security/defender/ | 404 |
 | /microsoft-365/security/defender-endpoint/microsoft-defender-endpoint | 503 |
-| ./wsl-plugins.md | 503 |
 | /microsoft-365/security/defender-endpoint/mde-plugin-wsl | 503 |
 | /mem/intune/fundamentals/what-is-intune | 503 |
-| ./intune.md | 503 |
-| /windows/security/operating-system-security/network-security/windows-firewall/hyper-v-firewall | 503 |
-| ./wsl-config.md | 503 |
+| /windows/security/operating-system-security/network-security/windows-firewall/hyper-v-firewall | 404 |
 | ./install.md | 503 |
 | ms-windows-store://collection?CollectionId=LinuxDistros | 503 |
 | ./use-custom-distro.md | 503 |
@@ -136,8 +112,7 @@
 | URL | State |
 | --- | --- |
 | https://en.wikipedia.org/wiki/Umask | 403 |
-| /windows/win32/fileio/reparse-points | 503 |
-| ./wsl-config.md#wslconf | 503 |
+| /windows/win32/fileio/reparse-points | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/filesystems.md
 
@@ -151,37 +126,27 @@
 
 | URL | State |
 | --- | --- |
-| install.md | 503 |
-| about.md | 503 |
 | compare-versions.md#whats-new-in-wsl-2 | 503 |
 | compare-versions.md | 503 |
 | faq.yml | 503 |
-| install.md | 503 |
 | install-on-server.md | 503 |
-| install-manual.md | 503 |
-| ./setup/environment.md | 503 |
 | https://insider.windows.com/getting-started | 301 |
 | https://blogs.msdn.microsoft.com/commandline/learn-about-windows-console-and-windows-subsystem-for-linux-wsl/ | 301 |
 | https://blogs.msdn.microsoft.com/commandline/ | 301 |
-| /archive/blogs/wsl/ | 503 |
+| /archive/blogs/wsl/ | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/install-manual.md
 
 | URL | State |
 | --- | --- |
-| ./install.md | 503 |
-| ./troubleshooting.md#installation-issues | 503 |
-| #step-2---check-requirements-for-running-wsl-2 | 503 |
-| #step-6---install-your-linux-distribution-of-choice | 503 |
+| #step-2---check-requirements-for-running-wsl-2 | 301 |
+| #step-6---install-your-linux-distribution-of-choice | 301 |
 | https://www.microsoft.com/software-download/windows10 | 302 |
 | https://devblogs.microsoft.com/commandline/wsl-2-support-is-coming-to-windows-10-versions-1903-and-1909 | 301 |
-| ms-settings:windowsupdate | 503 |
-| ./troubleshooting.md#error-0x80370102-the-virtual-machine-could-not-be-started-because-a-required-feature-is-not-installed | 503 |
-| ./compare-versions.md#wsl-in-the-microsoft-store | 503 |
+| ms-settings:windowsupdate | 404 |
 | https://devblogs.microsoft.com/commandline/wsl2-will-be-generally-available-in-windows-10-version-2004 | 301 |
 | https://aka.ms/cliblog | 301 |
-| ms-windows-store://collection?CollectionId=LinuxDistros | 503 |
-| media/store.png | 503 |
+| ms-windows-store://collection?CollectionId=LinuxDistros | 404 |
 | https://apps.microsoft.com/detail/9PDXGNCFSCZV | 301 |
 | https://apps.microsoft.com/detail/9NZ3KLHXDJP5 | 301 |
 | https://apps.microsoft.com/detail/9PN20MSR04DW | 301 |
@@ -191,57 +156,54 @@
 | https://apps.microsoft.com/detail/9N9TNGVNDL3Q | 301 |
 | https://apps.microsoft.com/detail/9P7BDVKVNXZ6 | 301 |
 | https://apps.microsoft.com/detail/9MSVKQC78PK6 | 301 |
-| https://apps.microsoft.com/detail/9MZNMNKSM73X | 403 |
+| https://apps.microsoft.com/detail/9MZNMNKSM73X | 301 |
 | https://apps.microsoft.com/detail/9NPCP8DRCHSN | 403 |
 | https://apps.microsoft.com/detail/9P6HT7L0QGRH | 403 |
-| https://apps.microsoft.com/detail/9P804CRF0395 | 403 |
-| https://apps.microsoft.com/detail/9P6NZFGV79KJ | 403 |
-| https://apps.microsoft.com/detail/9PKZ8GN18L5C | 403 |
-| https://apps.microsoft.com/detail/9N8XNFG3J1HT | 403 |
-| https://apps.microsoft.com/detail/9NW527WWDBCZ | 403 |
-| https://apps.microsoft.com/detail/9MWVQSNTMS7G | 403 |
-| https://apps.microsoft.com/detail/9P9RSPJDKX9G | 403 |
-| https://apps.microsoft.com/detail/9NWB78L1MPS2 | 403 |
-| https://apps.microsoft.com/detail/9MSSK2ZXXN11 | 403 |
-| https://apps.microsoft.com/detail/9NJGLDP5G04B | 403 |
+| https://apps.microsoft.com/detail/9P804CRF0395 | 301 |
+| https://apps.microsoft.com/detail/9P6NZFGV79KJ | 301 |
+| https://apps.microsoft.com/detail/9PKZ8GN18L5C | 301 |
+| https://apps.microsoft.com/detail/9N8XNFG3J1HT | 301 |
+| https://apps.microsoft.com/detail/9NW527WWDBCZ | 301 |
+| https://apps.microsoft.com/detail/9MWVQSNTMS7G | 301 |
+| https://apps.microsoft.com/detail/9P9RSPJDKX9G | 301 |
+| https://apps.microsoft.com/detail/9NWB78L1MPS2 | 301 |
+| https://apps.microsoft.com/detail/9MSSK2ZXXN11 | 301 |
+| https://apps.microsoft.com/detail/9NJGLDP5G04B | 301 |
 | https://apps.microsoft.com/detail/9NJGLDP5G04B | 403 |
 | https://apps.microsoft.com/detail/9NJFZK00FGKV | 403 |
 | https://apps.microsoft.com/detail/9N738KZGNB91 | 403 |
 | https://apps.microsoft.com/detail/9N648JDGXK2D | 403 |
-| https://apps.microsoft.com/detail/9PN498VPMF3Z | 403 |
-| https://apps.microsoft.com/detail/9MZ3D1TRP8T1 | 403 |
-| https://apps.microsoft.com/detail/9P41G2MV9CQ3 | 403 |
+| https://apps.microsoft.com/detail/9PN498VPMF3Z | 301 |
+| https://apps.microsoft.com/detail/9MZ3D1TRP8T1 | 301 |
+| https://apps.microsoft.com/detail/9P41G2MV9CQ3 | 301 |
 | https://apps.microsoft.com/detail/9PKR34TNCV07 | 403 |
 | https://apps.microsoft.com/detail/9PMC1FJR3JF3 | 403 |
-| https://apps.microsoft.com/detail/9N5MGJ01CVXC | 403 |
-| https://apps.microsoft.com/detail/9P068SN43NBQ | 403 |
-| https://apps.microsoft.com/detail/9N6CN5STZRX6 | 403 |
-| https://apps.microsoft.com/detail/9MXQ65HLMC27 | 403 |
-| https://apps.microsoft.com/detail/9MVFWTCT78ZN | 403 |
-| https://apps.microsoft.com/detail/9PP4JL775K1G | 403 |
-| https://apps.microsoft.com/detail/9NPBTNKMPVVV | 403 |
-| https://apps.microsoft.com/detail/9NGGZVB0BKD9 | 403 |
-| https://apps.microsoft.com/detail/9PGKJC9GPP2S | 403 |
-| https://apps.microsoft.com/detail/9P06H18WXBVP | 403 |
+| https://apps.microsoft.com/detail/9N5MGJ01CVXC | 301 |
+| https://apps.microsoft.com/detail/9P068SN43NBQ | 301 |
+| https://apps.microsoft.com/detail/9N6CN5STZRX6 | 301 |
+| https://apps.microsoft.com/detail/9MXQ65HLMC27 | 301 |
+| https://apps.microsoft.com/detail/9MVFWTCT78ZN | 301 |
+| https://apps.microsoft.com/detail/9PP4JL775K1G | 301 |
+| https://apps.microsoft.com/detail/9NPBTNKMPVVV | 301 |
+| https://apps.microsoft.com/detail/9NGGZVB0BKD9 | 301 |
+| https://apps.microsoft.com/detail/9PGKJC9GPP2S | 301 |
+| https://apps.microsoft.com/detail/9P06H18WXBVP | 301 |
 | https://apps.microsoft.com/detail/9P7L0QWBSLTK | 403 |
 | https://apps.microsoft.com/detail/9P5RWLM70SN9 | 403 |
 | https://apps.microsoft.com/detail/9NMD96XJJ19F | 403 |
 | https://apps.microsoft.com/detail/9NMDF21NV65Z | 403 |
 | https://apps.microsoft.com/detail/9N1M7Q4F1KQF | 403 |
 | https://apps.microsoft.com/detail/9N8WPJWZ4JX7 | 403 |
-| https://apps.microsoft.com/detail/9N6GDM4K2HNC | 403 |
-| https://apps.microsoft.com/detail/9NV1GV1PXZ6P | 403 |
-| https://apps.microsoft.com/detail/9P70GX2HQNHN | 403 |
-| https://apps.microsoft.com/detail/9N2XZFWMRRQW | 403 |
-| https://apps.microsoft.com/detail/9N8LP0X93VCP | 403 |
-| https://apps.microsoft.com/detail/9NQ0DQKJG91N | 403 |
-| https://apps.microsoft.com/detail/9N6P6053RS25 | 403 |
-| https://apps.microsoft.com/detail/9PLZ9KQTM5FN | 403 |
-| https://apps.microsoft.com/detail/9NX9DX5B8QKN | 403 |
+| https://apps.microsoft.com/detail/9N6GDM4K2HNC | 301 |
+| https://apps.microsoft.com/detail/9NV1GV1PXZ6P | 301 |
+| https://apps.microsoft.com/detail/9P70GX2HQNHN | 301 |
+| https://apps.microsoft.com/detail/9N2XZFWMRRQW | 301 |
+| https://apps.microsoft.com/detail/9N8LP0X93VCP | 301 |
+| https://apps.microsoft.com/detail/9NQ0DQKJG91N | 301 |
+| https://apps.microsoft.com/detail/9N6P6053RS25 | 301 |
+| https://apps.microsoft.com/detail/9PLZ9KQTM5FN | 301 |
+| https://apps.microsoft.com/detail/9NX9DX5B8QKN | 301 |
 | media/UbuntuStore.png | 503 |
-| ./setup/environment.md#set-up-your-linux-username-and-password | 503 |
-| media/UbuntuInstall.png | 503 |
-| ./troubleshooting.md#installation-issues | 503 |
 | https://aka.ms/wslubuntu | 301 |
 | https://aka.ms/wslubuntu2204 | 301 |
 | https://aka.ms/wslubuntu2004 | 301 |
@@ -256,27 +218,19 @@
 | https://aka.ms/wsl-SUSELinuxEnterpriseServer15SP2 | 301 |
 | https://aka.ms/wsl-sles-12 | 301 |
 | /powershell/module/microsoft.powershell.utility/invoke-webrequest | 503 |
-| /powershell/module/microsoft.powershell.utility/invoke-webrequest | 503 |
+| /powershell/module/microsoft.powershell.utility/invoke-webrequest | 404 |
 | install-on-server.md | 503 |
-| ./setup/environment.md#set-up-your-linux-username-and-password | 503 |
-| /windows/terminal | 503 |
-| media/terminal.png | 503 |
-| /windows/terminal/install | 503 |
+| /windows/terminal | 404 |
+| /windows/terminal/install | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/install-on-server.md
 
 | URL | State |
 | --- | --- |
 | /windows-server/get-started/whats-new-in-windows-server-2022 | 503 |
-| /windows-server/get-started/whats-new-in-windows-server-2025 | 503 |
-| install.md#change-the-default-linux-distribution-installed | 503 |
-| ./setup/environment.md#set-up-your-linux-username-and-password | 503 |
-| ./install.md#check-which-version-of-wsl-you-are-running | 503 |
-| ./setup/environment.md#update-and-upgrade-packages | 503 |
-| ./setup/environment.md#add-additional-distributions | 503 |
+| /windows-server/get-started/whats-new-in-windows-server-2025 | 404 |
 | ./tutorials/wsl-git.md | 503 |
 | ./install-manual.md#downloading-distributions | 503 |
-| ./setup/environment.md#set-up-your-linux-username-and-password | 503 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/install.md
 
@@ -284,56 +238,30 @@
 | --- | --- |
 | ./install-manual.md | 503 |
 | ./basic-commands.md#install | 503 |
-| ./install-manual.md | 503 |
-| ./troubleshooting.md#uninstall-legacy-version-of-wsl | 503 |
-| ./basic-commands.md#unregister-or-uninstall-a-linux-distribution | 503 |
-| ./troubleshooting.md#installation-issues | 503 |
-| ./use-custom-distro.md | 503 |
-| ./build-custom-distro.md | 503 |
-| ./setup/environment.md#set-up-your-linux-username-and-password | 503 |
-| ./setup/environment.md | 503 |
-| ./basic-commands.md | 503 |
-| ./install-manual.md#step-3---enable-virtual-machine-feature | 503 |
-| ./install-manual.md#step-4---download-the-linux-kernel-update-package | 503 |
-| ./basic-commands.md | 503 |
-| ./compare-versions.md | 503 |
-| ./setup/environment.md | 503 |
-| ms-windows-store://collection?CollectionId=LinuxDistros | 503 |
-| ./use-custom-distro.md | 503 |
-| ./build-custom-distro.md | 503 |
-| /windows/terminal/install | 503 |
-| /windows/terminal | 503 |
-| ./basic-commands.md | 503 |
-| https://github.com/microsoft/WSL/blob/master/distributions/DistributionInfo.json | 503 |
+| ms-windows-store://collection?CollectionId=LinuxDistros | 404 |
+| /windows/terminal/install | 404 |
+| /windows/terminal | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/intune.md
 
 | URL | State |
 | --- | --- |
-| ./compare-versions.md#wsl-in-the-microsoft-store | 503 |
-| ./wsl2-mount-disk.md | 503 |
-| ./wsl-config.md#configuration-settings-for-wslconfig | 503 |
-| https://github.com/microsoft/WSL/blob/master/intune/WSL.admx | 503 |
-| /windows/client-management/understanding-admx-backed-policies | 503 |
+| /windows/client-management/understanding-admx-backed-policies | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/networking.md
 
 | URL | State |
 | --- | --- |
-| #default-networking-mode-nat | 503 |
-| #mirrored-mode-networking | 503 |
-| #default-networking-mode-nat | 503 |
-| #mirrored-mode-networking | 503 |
-| media/wsl2-network-l2w.png | 503 |
+| #default-networking-mode-nat | 301 |
+| #mirrored-mode-networking | 301 |
+| #default-networking-mode-nat | 301 |
+| #mirrored-mode-networking | 301 |
 | /windows-server/networking/technologies/netsh/netsh-interface-portproxy | 503 |
 | https://stackoverflow.com/questions/9987409/want-to-know-what-is-ipv4-and-ipv6#:~:text=The%20basic%20difference%20is%20the,whereas%20IPv6%20has%20128%20bits. | 403 |
 | https://stackoverflow.com/questions/9987409/want-to-know-what-is-ipv4-and-ipv6#:~:text=The%20basic%20difference%20is%20the,whereas%20IPv6%20has%20128%20bits. | 403 |
-| ./wsl-config.md#configuration-settings-for-wslconfig | 503 |
-| /windows/security/operating-system-security/network-security/windows-firewall/hyper-v-firewall | 503 |
-| ./wsl-config.md#configuration-settings-for-wslconfig | 503 |
-| ./wsl-config.md#configuration-settings-for-wslconfig | 503 |
-| /windows/security/operating-system-security/network-security/windows-firewall/windows-firewall-with-advanced-security | 503 |
-| /windows/security/operating-system-security/network-security/windows-firewall/hyper-v-firewall | 503 |
+| /windows/security/operating-system-security/network-security/windows-firewall/hyper-v-firewall | 404 |
+| /windows/security/operating-system-security/network-security/windows-firewall/windows-firewall-with-advanced-security | 404 |
+| /windows/security/operating-system-security/network-security/windows-firewall/hyper-v-firewall | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/release-notes.md
 
@@ -386,7 +314,6 @@
 | https://blogs.windows.com/windowsexperience/2018/03/07/announcing-windows-10-insider-preview-build-17618-skip-ahead/ | 301 |
 | https://blogs.windows.com/windowsexperience/2018/02/27/announcing-windows-10-insider-preview-build-17110-fast/ | 301 |
 | https://blogs.windows.com/windowsexperience/2018/02/23/announcing-windows-10-insider-preview-build-17107-fast-ring/ | 301 |
-| https://github.com/MicrosoftDocs/WSL/blob/live/WSL/release-notes.md#build-17093 | 503 |
 | https://blogs.windows.com/windowsexperience/2018/02/14/announcing-windows-10-insider-preview-build-17101-fast-build-17604-skip-ahead/ | 301 |
 | https://blogs.windows.com/windowsexperience/2018/02/07/announcing-windows-10-insider-preview-build-17093-pc/ | 301 |
 | https://blogs.windows.com/windowsexperience/2018/01/24/announcing-windows-10-insider-preview-build-17083-for-pc/ | 301 |
@@ -418,10 +345,10 @@
 | https://blogs.windows.com/windowsexperience/2017/04/28/announcing-windows-10-insider-preview-build-16184-pc-build-15208-mobile/ | 301 |
 | https://blogs.windows.com/windowsexperience/2017/04/19/announcing-windows-10-insider-preview-build-16179-pc-build-15205-mobile/ | 301 |
 | https://blogs.windows.com/windowsexperience/2017/04/14/announcing-windows-10-insider-preview-build-16176-pc-build-15204-mobile/ | 301 |
-| /archive/blogs/wsl/serial-support-on-the-windows-subsystem-for-linux | 503 |
+| /archive/blogs/wsl/serial-support-on-the-windows-subsystem-for-linux | 404 |
 | /archive/blogs/wsl/file-system-improvements-to-the-windows-subsystem-for-linux | 503 |
 | https://blogs.windows.com/windowsexperience/2017/04/07/announcing-windows-10-insider-preview-build-16170-pc/ | 301 |
-| /archive/blogs/wsl/testing-the-windows-subsystem-for-linux | 503 |
+| /archive/blogs/wsl/testing-the-windows-subsystem-for-linux | 404 |
 | https://blogs.windows.com/windowsexperience/2017/02/28/announcing-windows-10-insider-preview-build-15046-pc/ | 301 |
 | https://blogs.windows.com/windowsexperience/2017/02/24/announcing-windows-10-insider-preview-build-15042-pc-build-15043-mobile/ | 301 |
 | https://blogs.windows.com/windowsexperience/2017/02/08/announcing-windows-10-insider-preview-build-15031-pc/ | 301 |
@@ -434,10 +361,10 @@
 | https://blogs.windows.com/windowsexperience/2016/11/17/announcing-windows-10-insider-preview-build-14971-for-pc/ | 301 |
 | https://blogs.windows.com/windowsexperience/2016/11/09/announcing-windows-10-insider-preview-build-14965-for-mobile-and-pc/ | 301 |
 | https://blogs.windows.com/windowsexperience/2016/11/03/announcing-windows-10-insider-preview-build-14959-for-mobile-and-pc/#iI82GufJxMF3POU1.97 | 301 |
-| /archive/blogs/wsl/wsl-antivirus-and-firewall-compatibility | 503 |
+| /archive/blogs/wsl/wsl-antivirus-and-firewall-compatibility | 404 |
 | https://blogs.windows.com/windowsexperience/2016/10/25/announcing-windows-10-insider-preview-build-14955-for-mobile-and-pc/#guGXQzKVFrZIDUYR.97 | 301 |
 | https://blogs.windows.com/windowsexperience/2016/10/19/announcing-windows-10-insider-preview-build-14951-for-mobile-and-pc/ | 301 |
-| /archive/blogs/wsl/windows-and-ubuntu-interoperability | 503 |
+| /archive/blogs/wsl/windows-and-ubuntu-interoperability | 404 |
 | ./filesystems.md | 503 |
 | https://blogs.windows.com/windowsexperience/2016/10/13/announcing-windows-10-insider-preview-build-14946-for-pc-and-mobile/#xj8GdVooEqo4H7H7.97 | 301 |
 | https://aka.ms/onefourninefourtwoooooo | 301 |
@@ -448,15 +375,14 @@
 | https://blogs.windows.com/windowsexperience/2016/08/17/announcing-windows-10-insider-preview-build-14905-for-pc-mobile/ | 301 |
 | https://blogs.windows.com/windowsexperience/2016/08/11/announcing-windows-10-insider-preview-build-14901-for-pc/ | 301 |
 | https://aka.ms/14388wip | 301 |
-| /archive/blogs/wsl/ | 503 |
+| /archive/blogs/wsl/ | 404 |
 | https://blogs.windows.com/windowsexperience/2016/06/28/announcing-windows-10-insider-preview-build-14376-for-pc-and-mobile/ | 301 |
 | https://blogs.windows.com/windowsexperience/2016/06/22/announcing-windows-10-insider-preview-build-14371-for-pc/ | 301 |
 | https://blogs.windows.com/windowsexperience/2016/06/14/announcing-windows-10-insider-preview-build-14366-mobile-build-14364/ | 301 |
 | https://aka.ms/wip14361 | 301 |
-| ./case-sensitivity.md | 503 |
 | https://aka.ms/wip14352 | 301 |
 | https://aka.ms/wip14342 | 301 |
-| /archive/blogs/wsl/ | 503 |
+| /archive/blogs/wsl/ | 404 |
 | https://aka.ms/wip14332 | 301 |
 | https://aka.ms/wip14328 | 301 |
 | https://xubuntugeek.blogspot.com/2012/09/how-to-install-oracle-jdk-7-manually-in.html | 302 |
@@ -467,57 +393,57 @@
 | --- | --- |
 | ../install.md | 503 |
 | ../media/wsl-install.png | 503 |
-| ../troubleshooting.md | 503 |
+| ../troubleshooting.md | 404 |
 | https://serverfault.com/questions/73084/what-characters-should-i-use-or-not-use-in-usernames-on-linux | 403 |
-| ../media/UbuntuInstall.png | 503 |
-| ms-windows-store://collection?CollectionId=LinuxDistros | 503 |
-| ../use-custom-distro.md | 503 |
-| ../build-custom-distro.md | 503 |
-| ../enterprise.md | 503 |
-| /windows/terminal/get-started | 503 |
-| /windows/terminal/get-started#invoke-the-command-palette | 503 |
-| /windows/terminal/#custom-actions | 503 |
-| /windows/terminal/customize-settings/startup | 503 |
-| /windows/terminal/customize-settings/appearance#theme | 503 |
-| /windows/terminal/customize-settings/color-schemes | 503 |
-| /windows/terminal/customize-settings/profile-general | 503 |
-| /windows/terminal/customize-settings/profile-appearance#background-image | 503 |
-| /windows/terminal/command-line-arguments?tabs=windows | 503 |
-| /windows/terminal/search | 503 |
-| /windows/terminal/tips-and-tricks | 503 |
-| /windows/terminal/tutorials/custom-prompt-setup | 503 |
-| /windows/terminal/tutorials/ssh | 503 |
-| /windows/terminal/tutorials/tab-title | 503 |
-| /windows/terminal/custom-terminal-gallery/custom-schemes | 503 |
-| /windows/terminal/troubleshooting | 503 |
-| ../media/terminal.png | 503 |
-| ../filesystems.md#file-storage-and-performance-across-file-systems | 503 |
-| ../media/windows-file-explorer.png | 503 |
-| ../tutorials/wsl-vscode.md | 503 |
-| ../media/vscode-remote-wsl-extensions.png | 503 |
-| /cpp/build/walkthrough-build-debug-wsl2 | 503 |
-| ../media/vs-target-system.png | 503 |
-| ../tutorials/wsl-git.md | 503 |
-| ../media/git-versions.gif | 503 |
-| ../tutorials/wsl-containers.md | 503 |
-| ../media/docker-running.png | 503 |
-| ../tutorials/wsl-database.md | 503 |
-| ../media/mongodb.png | 503 |
-| ../tutorials/gpu-compute.md | 503 |
-| ../media/gpu-acceleration.gif | 503 |
-| ../basic-commands.md | 503 |
-| ../filesystems.md#run-linux-tools-from-a-windows-command-line | 503 |
-| ../filesystems.md#mixing-linux-and-windows-commands | 503 |
-| ../filesystems.md#run-windows-tools-from-linux | 503 |
-| ../filesystems.md#run-windows-tools-from-linux | 503 |
-| ../wsl2-mount-disk.md | 503 |
-| ../media/wslmountsimple.png | 503 |
-| ../tutorials/gui-apps.md | 503 |
-| /windows/dev-environment/ | 503 |
-| ../troubleshooting.md | 503 |
-| ../faq.yml | 503 |
-| ../release-notes.md | 503 |
-| ../kernel-release-notes.md | 503 |
+| ../media/UbuntuInstall.png | 404 |
+| ms-windows-store://collection?CollectionId=LinuxDistros | 404 |
+| ../use-custom-distro.md | 404 |
+| ../build-custom-distro.md | 404 |
+| ../enterprise.md | 404 |
+| /windows/terminal/get-started | 404 |
+| /windows/terminal/get-started#invoke-the-command-palette | 404 |
+| /windows/terminal/#custom-actions | 404 |
+| /windows/terminal/customize-settings/startup | 404 |
+| /windows/terminal/customize-settings/appearance#theme | 404 |
+| /windows/terminal/customize-settings/color-schemes | 404 |
+| /windows/terminal/customize-settings/profile-general | 404 |
+| /windows/terminal/customize-settings/profile-appearance#background-image | 404 |
+| /windows/terminal/command-line-arguments?tabs=windows | 404 |
+| /windows/terminal/search | 404 |
+| /windows/terminal/tips-and-tricks | 404 |
+| /windows/terminal/tutorials/custom-prompt-setup | 404 |
+| /windows/terminal/tutorials/ssh | 404 |
+| /windows/terminal/tutorials/tab-title | 404 |
+| /windows/terminal/custom-terminal-gallery/custom-schemes | 404 |
+| /windows/terminal/troubleshooting | 404 |
+| ../media/terminal.png | 404 |
+| ../filesystems.md#file-storage-and-performance-across-file-systems | 404 |
+| ../media/windows-file-explorer.png | 404 |
+| ../tutorials/wsl-vscode.md | 404 |
+| ../media/vscode-remote-wsl-extensions.png | 404 |
+| /cpp/build/walkthrough-build-debug-wsl2 | 404 |
+| ../media/vs-target-system.png | 404 |
+| ../tutorials/wsl-git.md | 404 |
+| ../media/git-versions.gif | 404 |
+| ../tutorials/wsl-containers.md | 404 |
+| ../media/docker-running.png | 404 |
+| ../tutorials/wsl-database.md | 404 |
+| ../media/mongodb.png | 404 |
+| ../tutorials/gpu-compute.md | 404 |
+| ../media/gpu-acceleration.gif | 404 |
+| ../basic-commands.md | 404 |
+| ../filesystems.md#run-linux-tools-from-a-windows-command-line | 404 |
+| ../filesystems.md#mixing-linux-and-windows-commands | 404 |
+| ../filesystems.md#run-windows-tools-from-linux | 404 |
+| ../filesystems.md#run-windows-tools-from-linux | 404 |
+| ../wsl2-mount-disk.md | 404 |
+| ../media/wslmountsimple.png | 404 |
+| ../tutorials/gui-apps.md | 404 |
+| /windows/dev-environment/ | 404 |
+| ../troubleshooting.md | 404 |
+| ../faq.yml | 404 |
+| ../release-notes.md | 404 |
+| ../kernel-release-notes.md | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/store-release-notes.md
 
@@ -529,15 +455,11 @@
 
 | URL | State |
 | --- | --- |
-| #what-is-systemd-in-linux | 503 |
-| ./install.md | 503 |
-| #how-to-enable-systemd | 503 |
-| #systemd-demo-video | 503 |
-| #systemd-examples | 503 |
-| ./install.md | 503 |
+| #what-is-systemd-in-linux | 301 |
+| #how-to-enable-systemd | 301 |
+| #systemd-demo-video | 301 |
+| #systemd-examples | 301 |
 | https://aka.ms/wslstorepage | 301 |
-| media/systemd-enable.png | 503 |
-| wsl-config.md | 503 |
 | https://ubuntu.com/tutorials/run-dotnet-echo-bot-with-systemd-on-ubuntu-wsl#1-overview | 302 |
 | https://microk8s.io/ | 301 |
 | https://microk8s.io/docs/install-wsl2 | 301 |
