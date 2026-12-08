@@ -11,39 +11,25 @@
 
 | URL | State |
 | --- | --- |
-| ./install.md | 503 |
-| ./compare-versions.md#wsl-in-the-microsoft-store | 503 |
-| ./use-custom-distro.md | 503 |
-| ./build-custom-distro.md | 503 |
-| /windows/nodejs/setup-on-wsl2 | 503 |
+| /windows/nodejs/setup-on-wsl2 | 404 |
 | /windows/python/web-frameworks | 404 |
-| ./tutorials/wsl-database.md | 503 |
-| ./tutorials/wsl-database.md | 503 |
-| ./tutorials/wsl-database.md | 503 |
-| ./tutorials/gui-apps.md | 503 |
-| ./tutorials/gpu-compute.md | 503 |
-| opensource.md | 503 |
-| install.md | 503 |
-| /windows/wsl/basic-commands#set-default-wsl-version | 503 |
-| /linux | 503 |
+| /windows/wsl/basic-commands#set-default-wsl-version | 404 |
+| /linux | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/basic-commands.md
 
 | URL | State |
 | --- | --- |
 | https://apps.microsoft.com/detail/9P9TQF7MRM4R | 301 |
-| ./install.md | 503 |
-| ./disk-space.md | 503 |
-| ./manage.md | 503 |
+| ./manage.md | 404 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/build-custom-distro.md
 
 | URL | State |
 | --- | --- |
 | /windows/terminal/json-fragment-extensions#structure-of-the-json-files | 404 |
-| #systemd-recommendations | 503 |
+| #systemd-recommendations | 301 |
 | #configuration-file-recommendations | 301 |
-| ./use-custom-distro.md | 503 |
 | #test-the-distribution-locally | 301 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/case-sensitivity.md
@@ -58,22 +44,16 @@
 | URL | State |
 | --- | --- |
 | #exceptions-for-using-wsl-1-rather-than-wsl-2 | 301 |
-| ./install.md#upgrade-version-from-wsl-1-to-wsl-2 | 503 |
 | ms-settings:windowsupdate | 404 |
 | https://blogs.vmware.com/workstation/2020/05/vmware-workstation-now-supports-hyper-v-mode.html | 301 |
-| ./install-manual.md#step-2---check-requirements-for-running-wsl-2 | 503 |
-| ./basic-commands.md#set-wsl-version-to-1-or-2 | 503 |
-| ./kernel-release-notes.md | 503 |
 | https://devblogs.microsoft.com/commandline/the-windows-subsystem-for-linux-in-the-microsoft-store-is-now-generally-available-on-windows-10-and-11 | 301 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/connect-usb.md
 
 | URL | State |
 | --- | --- |
-| ./install.md | 503 |
-| ./basic-commands.md#set-wsl-version-to-1-or-2 | 503 |
 | ms-settings:windowsupdate | 404 |
-| /windows/package-manager/winget/ | 503 |
+| /windows/package-manager/winget/ | 404 |
 | https://github.com/dorssel/usbipd-win/releases/latest | 302 |
 | https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl | 301 |
 
@@ -87,10 +67,8 @@
 | #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 301 |
 | #how-to-expand-the-size-of-your-wsl-2-virtual-hard-disk | 301 |
 | #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 301 |
-| /windows-server/administration/windows-commands/diskpart | 503 |
+| /windows-server/administration/windows-commands/diskpart | 404 |
 | #how-to-locate-the-vhdx-file-and-disk-path-for-your-linux-distribution | 301 |
-| ./basic-commands.md#install | 503 |
-| ./basic-commands.md#unregister-or-uninstall-a-linux-distribution | 503 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/enterprise.md
 
@@ -98,13 +76,11 @@
 | --- | --- |
 | /mem/intune/ | 404 |
 | /microsoft-365/security/defender/ | 404 |
-| /microsoft-365/security/defender-endpoint/microsoft-defender-endpoint | 503 |
-| /microsoft-365/security/defender-endpoint/mde-plugin-wsl | 503 |
-| /mem/intune/fundamentals/what-is-intune | 503 |
+| /microsoft-365/security/defender-endpoint/microsoft-defender-endpoint | 404 |
+| /microsoft-365/security/defender-endpoint/mde-plugin-wsl | 404 |
+| /mem/intune/fundamentals/what-is-intune | 404 |
 | /windows/security/operating-system-security/network-security/windows-firewall/hyper-v-firewall | 404 |
-| ./install.md | 503 |
-| ms-windows-store://collection?CollectionId=LinuxDistros | 503 |
-| ./use-custom-distro.md | 503 |
+| ms-windows-store://collection?CollectionId=LinuxDistros | 404 |
 | http://www.craigloewen.com/blog/2019/12/04/running-puppet-quickly-in-wsl2/ | 301 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/file-permissions.md
@@ -118,18 +94,12 @@
 
 | URL | State |
 | --- | --- |
-| media/windows-file-explorer.png | 503 |
-| ./case-sensitivity.md | 503 |
 | https://golang.org/ | 301 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/index.md
 
 | URL | State |
 | --- | --- |
-| compare-versions.md#whats-new-in-wsl-2 | 503 |
-| compare-versions.md | 503 |
-| faq.yml | 503 |
-| install-on-server.md | 503 |
 | https://insider.windows.com/getting-started | 301 |
 | https://blogs.msdn.microsoft.com/commandline/learn-about-windows-console-and-windows-subsystem-for-linux-wsl/ | 301 |
 | https://blogs.msdn.microsoft.com/commandline/ | 301 |
@@ -159,8 +129,8 @@
 | https://apps.microsoft.com/detail/9MZNMNKSM73X | 301 |
 | https://apps.microsoft.com/detail/9NPCP8DRCHSN | 403 |
 | https://apps.microsoft.com/detail/9P6HT7L0QGRH | 403 |
-| https://apps.microsoft.com/detail/9P804CRF0395 | 301 |
-| https://apps.microsoft.com/detail/9P6NZFGV79KJ | 301 |
+| https://apps.microsoft.com/detail/9P804CRF0395 | 403 |
+| https://apps.microsoft.com/detail/9P6NZFGV79KJ | 403 |
 | https://apps.microsoft.com/detail/9PKZ8GN18L5C | 301 |
 | https://apps.microsoft.com/detail/9N8XNFG3J1HT | 301 |
 | https://apps.microsoft.com/detail/9NW527WWDBCZ | 301 |
@@ -169,41 +139,40 @@
 | https://apps.microsoft.com/detail/9NWB78L1MPS2 | 301 |
 | https://apps.microsoft.com/detail/9MSSK2ZXXN11 | 301 |
 | https://apps.microsoft.com/detail/9NJGLDP5G04B | 301 |
-| https://apps.microsoft.com/detail/9NJGLDP5G04B | 403 |
-| https://apps.microsoft.com/detail/9NJFZK00FGKV | 403 |
+| https://apps.microsoft.com/detail/9NJGLDP5G04B | 301 |
+| https://apps.microsoft.com/detail/9NJFZK00FGKV | 301 |
 | https://apps.microsoft.com/detail/9N738KZGNB91 | 403 |
 | https://apps.microsoft.com/detail/9N648JDGXK2D | 403 |
-| https://apps.microsoft.com/detail/9PN498VPMF3Z | 301 |
-| https://apps.microsoft.com/detail/9MZ3D1TRP8T1 | 301 |
+| https://apps.microsoft.com/detail/9PN498VPMF3Z | 403 |
+| https://apps.microsoft.com/detail/9MZ3D1TRP8T1 | 403 |
 | https://apps.microsoft.com/detail/9P41G2MV9CQ3 | 301 |
 | https://apps.microsoft.com/detail/9PKR34TNCV07 | 403 |
 | https://apps.microsoft.com/detail/9PMC1FJR3JF3 | 403 |
-| https://apps.microsoft.com/detail/9N5MGJ01CVXC | 301 |
-| https://apps.microsoft.com/detail/9P068SN43NBQ | 301 |
+| https://apps.microsoft.com/detail/9N5MGJ01CVXC | 403 |
+| https://apps.microsoft.com/detail/9P068SN43NBQ | 403 |
 | https://apps.microsoft.com/detail/9N6CN5STZRX6 | 301 |
 | https://apps.microsoft.com/detail/9MXQ65HLMC27 | 301 |
-| https://apps.microsoft.com/detail/9MVFWTCT78ZN | 301 |
-| https://apps.microsoft.com/detail/9PP4JL775K1G | 301 |
-| https://apps.microsoft.com/detail/9NPBTNKMPVVV | 301 |
-| https://apps.microsoft.com/detail/9NGGZVB0BKD9 | 301 |
-| https://apps.microsoft.com/detail/9PGKJC9GPP2S | 301 |
-| https://apps.microsoft.com/detail/9P06H18WXBVP | 301 |
-| https://apps.microsoft.com/detail/9P7L0QWBSLTK | 403 |
-| https://apps.microsoft.com/detail/9P5RWLM70SN9 | 403 |
+| https://apps.microsoft.com/detail/9MVFWTCT78ZN | 403 |
+| https://apps.microsoft.com/detail/9PP4JL775K1G | 403 |
+| https://apps.microsoft.com/detail/9NPBTNKMPVVV | 403 |
+| https://apps.microsoft.com/detail/9NGGZVB0BKD9 | 403 |
+| https://apps.microsoft.com/detail/9PGKJC9GPP2S | 403 |
+| https://apps.microsoft.com/detail/9P06H18WXBVP | 403 |
+| https://apps.microsoft.com/detail/9P7L0QWBSLTK | 301 |
+| https://apps.microsoft.com/detail/9P5RWLM70SN9 | 301 |
 | https://apps.microsoft.com/detail/9NMD96XJJ19F | 403 |
 | https://apps.microsoft.com/detail/9NMDF21NV65Z | 403 |
 | https://apps.microsoft.com/detail/9N1M7Q4F1KQF | 403 |
 | https://apps.microsoft.com/detail/9N8WPJWZ4JX7 | 403 |
 | https://apps.microsoft.com/detail/9N6GDM4K2HNC | 301 |
 | https://apps.microsoft.com/detail/9NV1GV1PXZ6P | 301 |
-| https://apps.microsoft.com/detail/9P70GX2HQNHN | 301 |
-| https://apps.microsoft.com/detail/9N2XZFWMRRQW | 301 |
+| https://apps.microsoft.com/detail/9P70GX2HQNHN | 403 |
+| https://apps.microsoft.com/detail/9N2XZFWMRRQW | 403 |
 | https://apps.microsoft.com/detail/9N8LP0X93VCP | 301 |
 | https://apps.microsoft.com/detail/9NQ0DQKJG91N | 301 |
-| https://apps.microsoft.com/detail/9N6P6053RS25 | 301 |
-| https://apps.microsoft.com/detail/9PLZ9KQTM5FN | 301 |
-| https://apps.microsoft.com/detail/9NX9DX5B8QKN | 301 |
-| media/UbuntuStore.png | 503 |
+| https://apps.microsoft.com/detail/9N6P6053RS25 | 403 |
+| https://apps.microsoft.com/detail/9PLZ9KQTM5FN | 403 |
+| https://apps.microsoft.com/detail/9NX9DX5B8QKN | 403 |
 | https://aka.ms/wslubuntu | 301 |
 | https://aka.ms/wslubuntu2204 | 301 |
 | https://aka.ms/wslubuntu2004 | 301 |
@@ -217,9 +186,8 @@
 | https://aka.ms/wsl-SUSELinuxEnterpriseServer15SP3 | 301 |
 | https://aka.ms/wsl-SUSELinuxEnterpriseServer15SP2 | 301 |
 | https://aka.ms/wsl-sles-12 | 301 |
-| /powershell/module/microsoft.powershell.utility/invoke-webrequest | 503 |
 | /powershell/module/microsoft.powershell.utility/invoke-webrequest | 404 |
-| install-on-server.md | 503 |
+| /powershell/module/microsoft.powershell.utility/invoke-webrequest | 404 |
 | /windows/terminal | 404 |
 | /windows/terminal/install | 404 |
 
@@ -227,17 +195,13 @@
 
 | URL | State |
 | --- | --- |
-| /windows-server/get-started/whats-new-in-windows-server-2022 | 503 |
+| /windows-server/get-started/whats-new-in-windows-server-2022 | 404 |
 | /windows-server/get-started/whats-new-in-windows-server-2025 | 404 |
-| ./tutorials/wsl-git.md | 503 |
-| ./install-manual.md#downloading-distributions | 503 |
 
 * https://github.com/MicrosoftDocs/WSL/blob/main/WSL/install.md
 
 | URL | State |
 | --- | --- |
-| ./install-manual.md | 503 |
-| ./basic-commands.md#install | 503 |
 | ms-windows-store://collection?CollectionId=LinuxDistros | 404 |
 | /windows/terminal/install | 404 |
 | /windows/terminal | 404 |
@@ -256,7 +220,7 @@
 | #mirrored-mode-networking | 301 |
 | #default-networking-mode-nat | 301 |
 | #mirrored-mode-networking | 301 |
-| /windows-server/networking/technologies/netsh/netsh-interface-portproxy | 503 |
+| /windows-server/networking/technologies/netsh/netsh-interface-portproxy | 404 |
 | https://stackoverflow.com/questions/9987409/want-to-know-what-is-ipv4-and-ipv6#:~:text=The%20basic%20difference%20is%20the,whereas%20IPv6%20has%20128%20bits. | 403 |
 | https://stackoverflow.com/questions/9987409/want-to-know-what-is-ipv4-and-ipv6#:~:text=The%20basic%20difference%20is%20the,whereas%20IPv6%20has%20128%20bits. | 403 |
 | /windows/security/operating-system-security/network-security/windows-firewall/hyper-v-firewall | 404 |
@@ -346,7 +310,7 @@
 | https://blogs.windows.com/windowsexperience/2017/04/19/announcing-windows-10-insider-preview-build-16179-pc-build-15205-mobile/ | 301 |
 | https://blogs.windows.com/windowsexperience/2017/04/14/announcing-windows-10-insider-preview-build-16176-pc-build-15204-mobile/ | 301 |
 | /archive/blogs/wsl/serial-support-on-the-windows-subsystem-for-linux | 404 |
-| /archive/blogs/wsl/file-system-improvements-to-the-windows-subsystem-for-linux | 503 |
+| /archive/blogs/wsl/file-system-improvements-to-the-windows-subsystem-for-linux | 404 |
 | https://blogs.windows.com/windowsexperience/2017/04/07/announcing-windows-10-insider-preview-build-16170-pc/ | 301 |
 | /archive/blogs/wsl/testing-the-windows-subsystem-for-linux | 404 |
 | https://blogs.windows.com/windowsexperience/2017/02/28/announcing-windows-10-insider-preview-build-15046-pc/ | 301 |
@@ -365,7 +329,6 @@
 | https://blogs.windows.com/windowsexperience/2016/10/25/announcing-windows-10-insider-preview-build-14955-for-mobile-and-pc/#guGXQzKVFrZIDUYR.97 | 301 |
 | https://blogs.windows.com/windowsexperience/2016/10/19/announcing-windows-10-insider-preview-build-14951-for-mobile-and-pc/ | 301 |
 | /archive/blogs/wsl/windows-and-ubuntu-interoperability | 404 |
-| ./filesystems.md | 503 |
 | https://blogs.windows.com/windowsexperience/2016/10/13/announcing-windows-10-insider-preview-build-14946-for-pc-and-mobile/#xj8GdVooEqo4H7H7.97 | 301 |
 | https://aka.ms/onefourninefourtwoooooo | 301 |
 | https://blogs.windows.com/windowsexperience/2016/09/28/announcing-windows-10-insider-preview-build-14936-for-pc/ | 301 |
@@ -391,8 +354,8 @@
 
 | URL | State |
 | --- | --- |
-| ../install.md | 503 |
-| ../media/wsl-install.png | 503 |
+| ../install.md | 404 |
+| ../media/wsl-install.png | 404 |
 | ../troubleshooting.md | 404 |
 | https://serverfault.com/questions/73084/what-characters-should-i-use-or-not-use-in-usernames-on-linux | 403 |
 | ../media/UbuntuInstall.png | 404 |
